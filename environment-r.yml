@@ -1,0 +1,11 @@
+name: tmoss-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.2.3
+  - r-survival=3.7_0
+  - r-data.table=1.15.2
+  - r-digest=0.6.36
+  - r-meta=7.0_0
+  - r-metafor=4.6_0
+  - r-riskregression=2023.12.21

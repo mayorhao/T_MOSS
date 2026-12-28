@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Participant data and results stay local.
+/data/
+/results/
+/demo/data/
+/demo/results/
+*.edf
+*.h5
+
+# The published axes are part of the repository.
+!/response_axes/*.csv

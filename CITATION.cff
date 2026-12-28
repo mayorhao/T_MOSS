@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "Please cite the paper below when you use this code or the response axes."
+title: "T-MOSS: Temporal responses of Multi-Organ Sleep to Stressor"
+type: software
+repository-code: "https://github.com/mayorhao/T_MOSS"
+authors:
+  - given-names: Jiahao
+    family-names: Fan
+  - given-names: M. Brandon
+    family-names: Westover
+  - given-names: Janet M.
+    family-names: Mullington
+  - given-names: Yue
+    family-names: Leng
+  - given-names: Guo-Qiang
+    family-names: Zhang
+  - given-names: Xiaojin
+    family-names: Li
+  - given-names: Qian
+    family-names: Xiao
+  - given-names: Katie L.
+    family-names: Stone
+  - given-names: Susan
+    family-names: Redline
+  - given-names: Robert J.
+    family-names: Thomas
+  - given-names: Licong
+    family-names: Cui
+  - given-names: Haoqi
+    family-names: Sun
+preferred-citation:
+  type: article
+  title: "T-MOSS: Temporal responses to recurrent perturbations provide new dimensions of sleep"
+  journal: medRxiv
+  year: 2026
+  doi: 10.64898/2026.12.14.26370163
+  authors:
+    - given-names: Jiahao
+      family-names: Fan
+    - given-names: M. Brandon
+      family-names: Westover
+    - given-names: Janet M.
+      family-names: Mullington
+    - given-names: Yue
+      family-names: Leng
+    - given-names: Guo-Qiang
+      family-names: Zhang
+    - given-names: Xiaojin
+      family-names: Li
+    - given-names: Qian
+      family-names: Xiao
+    - given-names: Katie L.
+      family-names: Stone
+    - given-names: Susan
+      family-names: Redline
+    - given-names: Robert J.
+      family-names: Thomas
+    - given-names: Licong
+      family-names: Cui
+    - given-names: Haoqi
+      family-names: Sun
